@@ -3,7 +3,7 @@ Hi 👋, I'm a student, aspiring software developer, and published author from I
 
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/imdivyanshuverma) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Divyanshuauthor) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:imdivyanshuverma08@gmail.com) 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/imdivyanshuverma) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Divyanshuauthor) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:founder@univaram.in) 
 
 # 💻 Tech Stack:
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
